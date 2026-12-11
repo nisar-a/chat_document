@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f8fc; color: #17243d; font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea { font: inherit; }
+a { color: inherit; text-decoration: none; }
+.shell { min-height: 100vh; display: flex; }
+.sidebar { width: 248px; background: #fff; border-right: 1px solid #e8ebf2; padding: 26px 18px; display: flex; flex-direction: column; }
+.brand { display:flex; align-items:center; gap:11px; font-size:19px; font-weight:750; letter-spacing:-.4px; }
+.brand-icon { display:grid; place-items:center; width:34px; height:34px; border-radius:11px; color:#fff; background:linear-gradient(145deg,#6657ef,#8878fa); }
+.nav { display:grid; gap:7px; margin-top:42px; }
+.nav a { display:flex; gap:12px; align-items:center; padding:11px 12px; border-radius:9px; color:#68758a; font-size:14px; font-weight:600; }
+.nav a:hover,.nav a.active { color:#5145e5; background:#f0efff; }
+.main { flex:1; min-width:0; }
+.topbar { height:76px; background:#fff; border-bottom:1px solid #e8ebf2; display:flex; align-items:center; justify-content:space-between; padding:0 40px; }
+.content { max-width:1100px; margin:0 auto; padding:38px 40px; }
+.card { background:#fff; border:1px solid #e8ebf2; border-radius:16px; box-shadow:0 12px 40px rgba(27,38,66,.04); }
+.button { display:inline-flex; align-items:center; justify-content:center; gap:8px; border:0; border-radius:9px; padding:11px 16px; background:#5145e5; color:white; font-weight:650; cursor:pointer; }
+.button:disabled { opacity:.55; cursor:not-allowed; }
+.button.secondary { background:#f1f2f8; color:#34405a; }
+.field { width:100%; border:1px solid #dfe3ed; border-radius:9px; padding:12px 13px; outline:none; background:#fff; }
+.field:focus { border-color:#766bea; box-shadow:0 0 0 3px #eceaff; }
+.muted { color:#718096; }
+@media(max-width:760px) {
+  .sidebar { width:64px; padding:20px 10px; align-items:center; }
+  .brand span,.nav a span,.sidebar-foot { display:none; }
+  .nav { width:100%; }
+  .nav a { justify-content:center; padding:12px 7px; }
+  .topbar { height:64px; padding:0 18px; }
+  .content { padding:26px 18px; }
+}
